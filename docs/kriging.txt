@@ -1,0 +1,10 @@
+Withhold county
+zero MAE 0.9886 RMSE 2.5415
+six neighbors MAE 0.606 RMSE 1.2592
+kriging MAE 0.5941 RMSE 1.2472
+Kriging 90% coverage 0.8983
+Withhold state
+zero MAE 0.9886 RMSE 2.5415
+six neighbors MAE 0.8559 RMSE 1.7626
+kriging MAE 0.8101 RMSE 1.7409
+Kriging 90% coverage 0.8286

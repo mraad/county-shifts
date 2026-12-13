@@ -1,0 +1,11 @@
+variance noise persistence [0.54104 0.04216 0.33895]
+all kalman MAE 0.511684
+local minus kalman 0.002043 95% interval [-0.006872  0.012178]
+all local MAE 0.513727
+all shuffled MAE 0.521440
+local minus shuffled -0.007713 95% interval [-0.020532 -0.000388]
+no2020 kalman MAE 0.385858
+local minus kalman -0.000589 95% interval [-0.008389  0.006855]
+no2020 local MAE 0.385268
+no2020 shuffled MAE 0.388152
+local minus shuffled -0.002884 95% interval [-0.006193  0.000662]

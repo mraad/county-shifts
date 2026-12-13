@@ -1,0 +1,36 @@
+Independent calibration
+thresholds [0.22573 0.25889 0.23433]
+scenario detector six_month_alert miss mean_delay_if_hit
+quiet fixed 0.1130 - -
+quiet local 0.0865 - -
+quiet confirmed 0.1025 - -
+isolated fixed 0.5795 0.4205 1.403
+isolated local 0.5155 0.4845 1.430
+isolated confirmed 0.5610 0.4390 1.423
+simultaneous fixed 0.5795 0.4205 1.403
+simultaneous local 0.5490 0.4510 1.508
+simultaneous confirmed 0.5790 0.4210 1.460
+wave fixed 0.5795 0.4205 1.403
+wave local 0.5735 0.4265 1.341
+wave confirmed 0.5845 0.4155 1.393
+stopped fixed 0.1130 - -
+stopped local 0.1075 - -
+stopped confirmed 0.1155 - -
+Matched evaluation false alerts (descriptive only)
+thresholds [0.24127 0.26799 0.24814]
+scenario detector six_month_alert miss mean_delay_if_hit
+quiet fixed 0.1000 - -
+quiet local 0.0805 - -
+quiet confirmed 0.0915 - -
+isolated fixed 0.5475 0.4525 1.420
+isolated local 0.4935 0.5065 1.450
+isolated confirmed 0.5310 0.4690 1.422
+simultaneous fixed 0.5475 0.4525 1.420
+simultaneous local 0.5270 0.4730 1.514
+simultaneous confirmed 0.5495 0.4505 1.462
+wave fixed 0.5475 0.4525 1.420
+wave local 0.5565 0.4435 1.349
+wave confirmed 0.5550 0.4450 1.395
+stopped fixed 0.1000 - -
+stopped local 0.1000 - -
+stopped confirmed 0.1000 - -

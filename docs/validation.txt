@@ -1,0 +1,22 @@
+3079 additional counties, 49 state codes, 112 months
+Forecast SD cuts 0.3976 0.6435
+group model MAE log_density coverage90
+all kalman 0.51168 -3.47952 0.87867
+all independent 0.53998 -2.11457 0.89644
+all path 0.53813 -2.06119 0.89078
+low kalman 0.36465 -6.10132 0.82423
+low independent 0.38498 -3.11626 0.84994
+low path 0.38632 -3.05853 0.84651
+middle kalman 0.47190 -2.43668 0.88744
+middle independent 0.49916 -1.60837 0.90528
+middle path 0.49759 -1.56718 0.89797
+high kalman 0.69865 -1.89800 0.92440
+high independent 0.73595 -1.61810 0.93413
+high path 0.73062 -1.55689 0.92789
+no2020 kalman 0.38586 -0.70822 0.91806
+no2020 independent 0.39874 -0.72287 0.93068
+no2020 path 0.39115 -0.68572 0.92405
+path minus independent MAE -0.001850 95% block interval [-0.011175  0.011467] states improved 26
+path minus independent log_density 0.053376 95% block interval [0.029934 0.093544] states improved 49
+path minus kalman MAE 0.026446 95% block interval [0.000858 0.073133] states improved 5
+path minus kalman log_density 1.418324 95% block interval [0.00668  4.541142] states improved 49

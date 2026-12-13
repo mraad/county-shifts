@@ -1,0 +1,10 @@
+2020-04 global I 0.566 {'HH': 216, 'LL': 259, 'HL': 4, 'LH': 6}
+18053 LH FDR False Gi* 0.69 tau -0.06
+36081 HH FDR False Gi* 2.6 tau 0.1
+2020-05 global I 0.458 {'HH': 56, 'LL': 38, 'HL': 4, 'LH': 3}
+18053 LL FDR False Gi* 0.69 tau -0.05
+36081 HH FDR True Gi* 5.21 tau 0.19
+2024-04 global I 0.425 {'HH': 56, 'LL': 94, 'HL': 5, 'LH': 1}
+18053 HH FDR False Gi* 0.73 tau -0.04
+36081 HH FDR False Gi* 0.5 tau 0.4
+Median monthly global I 0.381

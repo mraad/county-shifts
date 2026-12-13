@@ -1,0 +1,16 @@
+all model mean_log_density MAE
+fixed -2.072997 0.538998
+local -2.053480 0.529986
+shuffled -2.053641 0.530603
+national -2.053648 0.530697
+local minus fixed 0.019517 95% interval [0.000508 0.057675]
+local minus shuffled 0.000161 95% interval [-0.001755  0.001446]
+local minus national 0.000168 95% interval [-0.001647  0.001434]
+no2020 model mean_log_density MAE
+fixed -0.685060 0.390638
+local -0.683753 0.390288
+shuffled -0.684522 0.390349
+national -0.684506 0.390367
+local minus fixed 0.001307 95% interval [0.000407 0.003268]
+local minus shuffled 0.000769 95% interval [0.000301 0.001772]
+local minus national 0.000753 95% interval [0.00027  0.001759]

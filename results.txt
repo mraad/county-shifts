@@ -1,0 +1,20 @@
+geoId/18053 ['geoId/18009', 'geoId/18069', 'geoId/18169', 'geoId/18035', 'geoId/18067', 'geoId/18095'] neighbor means Mar-Jun 2020 [ 4.88 19.88 15.48 10.93]
+geoId/36081 ['geoId/36047', 'geoId/36061', 'geoId/36005', 'geoId/34017', 'geoId/36059', 'geoId/36085'] neighbor means Mar-Jun 2020 [ 5.15 13.32 18.98 15.73]
+state False k 0 median monthly Moran I 0.338
+all MAE, RMSE [0.50862 1.37972]
+2015-19 MAE, RMSE [0.27924 0.40645]
+state False k 4 median monthly Moran I 0.33
+all MAE, RMSE [0.51746 1.38721]
+2015-19 MAE, RMSE [0.27897 0.40529]
+state False k 6 median monthly Moran I 0.329
+all MAE, RMSE [0.51949 1.38901]
+2015-19 MAE, RMSE [0.27905 0.40515]
+state False k 8 median monthly Moran I 0.329
+all MAE, RMSE [0.52107 1.39029]
+2015-19 MAE, RMSE [0.27923 0.40523]
+state True k 0 median monthly Moran I 0.329
+all MAE, RMSE [0.52902 1.39701]
+2015-19 MAE, RMSE [0.28045 0.40654]
+state True k 6 median monthly Moran I 0.33
+all MAE, RMSE [0.52883 1.39722]
+2015-19 MAE, RMSE [0.28008 0.40603]

@@ -1,0 +1,12 @@
+Thresholds [0.1775 0.1765]
+case detector pre_event_any six_month_any monthly_rate delay_if_detected
+quiet fixed 0.106 0.167 0.0412 -
+quiet local 0.107 0.170 0.0422 -
+isolated fixed 0.106 0.691 0.2367 1.366
+isolated local 0.107 0.691 0.2372 1.373
+simultaneous fixed 0.106 0.691 0.2367 1.366
+simultaneous local 0.107 0.745 0.2693 1.447
+wave fixed 0.106 0.691 0.2367 1.366
+wave local 0.112 0.751 0.2753 1.268
+stopped fixed 0.106 0.167 0.0412 -
+stopped local 0.112 0.226 0.0583 -
